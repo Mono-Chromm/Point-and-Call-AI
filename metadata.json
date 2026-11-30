@@ -1,0 +1,6 @@
+{
+  "name": "Point&Call: AI Infrastructure Defect Assistant",
+  "description": "Point your camera at damage. Call it in. An AI-assisted civic infrastructure defect triage tool aligned with SDG 9 for reporting and prioritizing road, sidewalk, wall, and bridge repairs.",
+  "requestFramePermissions": ["camera"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

@@ -1,4 +1,5 @@
 import React, { useEffect, useRef, useState } from "react";
+import { AlertTriangle } from "lucide-react";
 import { Navbar } from "./components/Navbar";
 import { UploadPanel } from "./components/UploadPanel";
 import { AssessmentCards } from "./components/AssessmentCards";
@@ -386,13 +387,19 @@ export function App() {
       </main>
 
       <footer className="mt-12 border-t border-[#DCE6DA] bg-white/60">
-        <div className="mx-auto flex max-w-6xl flex-col gap-2 px-4 py-6 text-xs text-[#55695D] sm:flex-row sm:items-center sm:justify-between sm:px-6">
-          <p className="font-medium text-[#1E3327]">
+        <div className="mx-auto flex max-w-6xl flex-col gap-3 px-4 py-6 text-xs text-[#55695D] sm:px-6 md:flex-row md:items-center md:justify-between md:gap-6">
+          <p className="font-medium text-[#1E3327] shrink-0">
             Point&amp;Call · AI Infrastructure Defect Assistant · SDG 9 Resilient Infrastructure
           </p>
-          <p>
-            AI triage assists citizens and maintenance teams; always confirm repairs with a licensed
-            civil engineer.
+          <p className="flex items-start gap-2 leading-relaxed text-[#46594D]">
+            <AlertTriangle
+              className="mt-0.5 h-4 w-4 shrink-0 text-amber-700"
+              aria-hidden="true"
+            />
+            <span>
+              AI scans can make mistakes. Results are a first opinion only—check with a civil
+              engineer or local public works office before making repairs.
+            </span>
           </p>
         </div>
       </footer>

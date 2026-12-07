@@ -1,6 +1,7 @@
 import React, { useRef, useState } from "react";
 import {
   AlertCircle,
+  AlertTriangle,
   Camera,
   ImagePlus,
   Loader2,
@@ -310,6 +311,20 @@ export function UploadPanel({
             </>
           )}
         </button>
+
+        <div
+          role="note"
+          className="mt-3 flex items-start gap-2.5 rounded-xl border border-amber-200/90 bg-amber-50/70 px-3.5 py-2.5 text-xs leading-relaxed text-[#4A3B16]"
+        >
+          <AlertTriangle
+            className="mt-0.5 h-4 w-4 shrink-0 text-amber-700"
+            aria-hidden="true"
+          />
+          <p>
+            AI scans can make mistakes. Results are a first opinion only—check with a civil
+            engineer or local public works office before making repairs.
+          </p>
+        </div>
       </div>
     </section>
   );
